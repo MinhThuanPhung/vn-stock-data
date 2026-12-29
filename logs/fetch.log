@@ -1164,3 +1164,33 @@
 2026-12-28 21:18:17,353 [WARNING] VGI: Không có data (2026-12-25 → 2026-12-27)
 2026-12-28 21:18:17,481 [INFO] VPB: ✓ 1 dòng
 2026-12-28 21:18:17,481 [INFO] === Xong: 16/21 tickers | 16 dòng mới ===
+2026-12-29 18:27:19,042 [INFO] Mã mới (backfill 90 ngày): DAG, MFS, OIL, TVD, VGI
+2026-12-29 18:27:19,042 [INFO] Fetch từ 2026-12-26 → 2026-12-28
+2026-12-29 18:27:19,583 [INFO] ACB: ✓ 1 dòng
+2026-12-29 18:27:19,745 [INFO] AFX: ✓ 1 dòng
+2026-12-29 18:27:19,871 [INFO] ANT: ✓ 1 dòng
+2026-12-29 18:27:20,177 [ERROR] $DAG.VN: possibly delisted; no timezone found
+2026-12-29 18:27:20,178 [WARNING] DAG: Không có data (2026-12-26 → 2026-12-28)
+2026-12-29 18:27:20,294 [ERROR] $FUEFCV50.VN: possibly delisted; no price data found  (1d 2026-12-26 -> 2026-12-29)
+2026-12-29 18:27:20,294 [WARNING] FUEFCV50: Không có data (2026-12-26 → 2026-12-28)
+2026-12-29 18:27:20,423 [INFO] FUESSV30: ✓ 1 dòng
+2026-12-29 18:27:20,542 [INFO] FUESSV50: ✓ 1 dòng
+2026-12-29 18:27:20,699 [INFO] FUEVFVND: ✓ 1 dòng
+2026-12-29 18:27:20,826 [INFO] FUEVN100: ✓ 1 dòng
+2026-12-29 18:27:20,967 [INFO] GAS: ✓ 1 dòng
+2026-12-29 18:27:21,170 [INFO] HPG: ✓ 1 dòng
+2026-12-29 18:27:21,320 [INFO] ITC: ✓ 1 dòng
+2026-12-29 18:27:21,505 [INFO] MBB: ✓ 1 dòng
+2026-12-29 18:27:21,831 [ERROR] $MFS.VN: possibly delisted; no timezone found
+2026-12-29 18:27:21,832 [WARNING] MFS: Không có data (2026-12-26 → 2026-12-28)
+2026-12-29 18:27:21,995 [ERROR] $OIL.VN: possibly delisted; no timezone found
+2026-12-29 18:27:21,995 [WARNING] OIL: Không có data (2026-12-26 → 2026-12-28)
+2026-12-29 18:27:22,129 [INFO] POW: ✓ 1 dòng
+2026-12-29 18:27:22,307 [INFO] SHB: ✓ 1 dòng
+2026-12-29 18:27:22,448 [INFO] TCB: ✓ 1 dòng
+2026-12-29 18:27:22,631 [ERROR] $TVD.VN: possibly delisted; no price data found  (1d 2026-09-30 -> 2026-12-29)
+2026-12-29 18:27:22,632 [WARNING] TVD: Không có data (2026-12-26 → 2026-12-28)
+2026-12-29 18:27:22,838 [ERROR] $VGI.VN: possibly delisted; no timezone found
+2026-12-29 18:27:22,839 [WARNING] VGI: Không có data (2026-12-26 → 2026-12-28)
+2026-12-29 18:27:22,977 [INFO] VPB: ✓ 1 dòng
+2026-12-29 18:27:22,977 [INFO] === Xong: 15/21 tickers | 15 dòng mới ===
