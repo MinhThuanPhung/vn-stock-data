@@ -1194,3 +1194,32 @@
 2026-12-29 18:27:22,839 [WARNING] VGI: Không có data (2026-12-26 → 2026-12-28)
 2026-12-29 18:27:22,977 [INFO] VPB: ✓ 1 dòng
 2026-12-29 18:27:22,977 [INFO] === Xong: 15/21 tickers | 15 dòng mới ===
+2026-12-30 23:17:25,849 [INFO] Mã mới (backfill 90 ngày): DAG, MFS, OIL, TVD, VGI
+2026-12-30 23:17:25,850 [INFO] Fetch từ 2026-12-29 → 2026-12-29
+2026-12-30 23:17:26,562 [INFO] ACB: ✓ 1 dòng
+2026-12-30 23:17:26,690 [INFO] AFX: ✓ 1 dòng
+2026-12-30 23:17:26,822 [INFO] ANT: ✓ 1 dòng
+2026-12-30 23:17:27,061 [ERROR] $DAG.VN: possibly delisted; no timezone found
+2026-12-30 23:17:27,062 [WARNING] DAG: Không có data (2026-12-29 → 2026-12-29)
+2026-12-30 23:17:27,186 [ERROR] $FUEFCV50.VN: possibly delisted; no price data found  (1d 2026-12-29 -> 2026-12-30)
+2026-12-30 23:17:27,187 [WARNING] FUEFCV50: Không có data (2026-12-29 → 2026-12-29)
+2026-12-30 23:17:27,316 [INFO] FUESSV30: ✓ 1 dòng
+2026-12-30 23:17:27,491 [INFO] FUESSV50: ✓ 1 dòng
+2026-12-30 23:17:27,757 [INFO] FUEVFVND: ✓ 1 dòng
+2026-12-30 23:17:27,964 [INFO] FUEVN100: ✓ 1 dòng
+2026-12-30 23:17:28,110 [INFO] GAS: ✓ 1 dòng
+2026-12-30 23:17:28,254 [INFO] HPG: ✓ 1 dòng
+2026-12-30 23:17:28,407 [INFO] ITC: ✓ 1 dòng
+2026-12-30 23:17:28,551 [INFO] MBB: ✓ 1 dòng
+2026-12-30 23:17:28,824 [ERROR] $MFS.VN: possibly delisted; no timezone found
+2026-12-30 23:17:28,825 [WARNING] MFS: Không có data (2026-12-29 → 2026-12-29)
+2026-12-30 23:17:28,992 [ERROR] $OIL.VN: possibly delisted; no timezone found
+2026-12-30 23:17:28,992 [WARNING] OIL: Không có data (2026-12-29 → 2026-12-29)
+2026-12-30 23:17:29,119 [INFO] POW: ✓ 1 dòng
+2026-12-30 23:17:29,272 [INFO] SHB: ✓ 1 dòng
+2026-12-30 23:17:29,406 [INFO] TCB: ✓ 1 dòng
+2026-12-30 23:17:29,534 [INFO] TVD: ✓ 1 dòng
+2026-12-30 23:17:29,705 [ERROR] $VGI.VN: possibly delisted; no timezone found
+2026-12-30 23:17:29,705 [WARNING] VGI: Không có data (2026-12-29 → 2026-12-29)
+2026-12-30 23:17:29,850 [INFO] VPB: ✓ 1 dòng
+2026-12-30 23:17:29,850 [INFO] === Xong: 16/21 tickers | 16 dòng mới ===
